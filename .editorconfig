@@ -361,6 +361,7 @@ dotnet_diagnostic.SA1111.severity = none
 dotnet_diagnostic.SA1309.severity = none
 dotnet_diagnostic.SA1629.severity = none
 dotnet_diagnostic.SA1214.severity = none
+dotnet_diagnostic.SA1518.severity = none
 
 # Отключаем излишние правила StyleCop для документирующих комментариев
 dotnet_diagnostic.SA1623.severity = none

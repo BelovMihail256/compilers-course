@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Motion.Interpreter/Motion.Interpreter.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Motion.Interpreter.UnitTests/Motion.Interpreter.UnitTests.csproj" />
+  </Folder>
+</Solution>
